@@ -1,0 +1,10 @@
+{
+  "projects": [
+    {
+      "id": "pd747a71e755",
+      "runner": "windows-2022",
+      "secret_suffix": "D747A71E755",
+      "rev": "932d0130214e5b16"
+    }
+  ]
+}
